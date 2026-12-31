@@ -2,7 +2,7 @@
 title: "Error Material"
 description: "Una aproximación a la definición jurisprudencial del error material en el derecho procesal paraguayo"
 tags: ["derecho", "error", "procesal"]
-draft: true
+draft: false
 date: 2024-03-15
 ---
 
@@ -10,30 +10,31 @@ date: 2024-03-15
 
 ### Sobre la precisión del lenguaje
 
-Un error material —en el sentido que la Real Academia conserva relegado en sus márgenes— es aquel "yerro que por inadvertencia deja escapar quien escribe o habla" cuya significación tiende a cero. No es un error de razonamiento, sino un desliz en la ejecución: una cifra mal transcrita, un nombre mal anotado, una incongruencia entre los considerandos y la parte dispositiva.
+Un error material —en el sentido que la Real Academia conserva relegado en sus márgenes— es aquel "yerro que por inadvertencia deja escapar quien escribe o habla" —es esperable que su significado tienda a cero. No es un error de razonamiento, sino un desliz en la ejecución: una cifra mal transcrita, un nombre mal anotado, una incongruencia entre los considerandos y la parte dispositiva.
 
 Este tipo de errores ocupan un lugar peculiar en la técnica procesal. A diferencia de los errores que tocan el fondo de la decisión, los errores materiales parecerían triviales —y en cierto sentido lo son—, pero justamente por eso merecen un régimen especial: deben corregirse sin necesidad de abrir nuevamente el debate o rehacer la decisión.
 
 ### El régimen jurisprudencial
 
-La Corte Suprema de Justicia ha sido consultada repetidas veces sobre qué constituye un error material, pero ha tendido a responder de modo evasivo, negando el error sin definir qué es. La excepción notable es el Dr. Ramírez Candia, quien caracterizó los errores materiales como:
+La Corte Suprema de Justicia ha sido consultada repetidas veces sobre qué constituye un error material, pero entiendo a fallado en dar una definicion.
+
+Sólo recientemente he hallado caracterizaciones más nítidas. El Dr. Ramírez Candia, fue el primero que caracterizó los errores materiales como:
 
 > "errores de copia o meramente aritméticos, equívocos referentes a nombres y calidades de las partes"
 
 Ref: [A.S. Nº 756 del 18 de noviembre de 2022](https://res.vyllalba.uk/94163.pdf), dictado en el expediente *COOPERATIVA CHORTITZER LTDA. C/ RES. NRO. 7930007082/19 DEL 26 DE DICIEMBRE Y OTRA DICTADAS POR LA SUBSECRETARÍA DE ESTADO DE TRIBUTACIÓN*, Nro. 659 — Año 2021.
 
-Esta caracterización ha adquirido cierta estabilidad en decisiones posteriores. Si bien el [A.S. Nº 1231 del 04 de diciembre de 2020](https://res.vyllalba.uk/84134.pdf) ya había caracterizado la noción de modo más sistemático:
+Esta caracterización ha adquirido cierta estabilidad en decisiones posteriores. Si bien el [A.S. Nº 1231 del 04 de diciembre de 2020](https://res.vyllalba.uk/84134.pdf) ya había caracterizado la noción de modo más sistemático.
 
 > "constituyen errores materiales, en términos de la disposición, los errores de copia o aritméticos, los equívocos en que hubiese incurrido el juez acerca de los nombres y calidades de las partes, y la contradicción que pudiere existir entre los considerandos y la parte dispositiva"
 
-Esta fórmula se ha replicado desde entonces en una serie de decisiones consistentes:
-
-1. *Ostaciano Lopez Gonzalez Y Otros S/ Estafa Y Otro*, A.I. Nº 1034 del 5 de diciembre de 2022.
-2. *Pedro Antonio Galeano Valdez Y Otros S/estafa*, A.S. Nº 891 del 22 de diciembre de 2022.
-3. *Juan José Bernis C/ Res. Nro. 010-025 De Fecha 04/02/16 Dictada Por El Instituto De Previsión Social*, Nro. 456 — Año 2017.[A.S. 818 del año 2022](https://res.vyllalba.uk/94562.pdf).
-4. *Leda Mabel Lorenz Moran C/ Municipalidad De Iruña 5/ Demanda Contencioso Administrativa Y Solicitud De Medida Cautelar De Urgencia*, [A.S. Nº 820 del 15 de diciembre de 2022](https://res.vyllalba.uk/94564.pdf).
+Esta fórmula se ha replicado desde entonces en una serie de decisiones consistentes.
 
 En cada ocasión, la caracterización permanece substancialmente idéntica.
+
+La sala constitucional ha delimitado también la idea de error material de otra que pudiera meclarse con ella: la de expresión oscura:
+
+> Al respecto, constituyen "errores materiales", en los términos de la norma citada, los errores de copia o aritméticos, los equivocos en que hubiese ocurrido el juez acerca de los nombres y calidades d e las partes y la contradicción que pudiese existir entre los considerandos y la parte dispositiva. Por "expresión oscura" debe entenderse cualquier discordancia que resulte entre la idea y los vocablos utilizados para representarla.[^dist]
 
 ### Análisis conceptual
 
@@ -58,6 +59,11 @@ En términos de política judicial, esto tiene sentido: la corrección de errore
 
 La jurisprudencia paraguaya, a través de estas decisiones reiteradas, ha logrado construir una noción operativa de error material que va más allá de la simple negación. Aunque aún existen áreas grises —sobre todo cuando se trata de errores que rozan tanto lo fáctico como lo formal—, la línea cardinal es clara: el error material es aquel que puede subsanarse sin reabrir la cuestión controvertida, porque no afecta la decisión sino su enunciación.
 
-#### Nota sobre los links
-
-Las referencias que contienen links han sido verificadas, me disculpo diciendo que el artículo lo escribí cuando mi base de datos no estaba completa así que pueden haber error. Posteriores correcciones serán necesarias a fin de verificar cada uno de los expedientes. 
+[^dist]: `@jurisprudencia{CSJ100926,  author       = {Corte Suprema de Justicia \& Cesar Manuel Diesel Junghanns},
+  title        = {Acuerdo y Sentencia 515},
+  year         = {2023},
+  institution  = {SALA CONSTITUCIONAL},
+  pages        = {1},
+  publisher    = {Corte Suprema de Justicia},
+  url          = {https://res.vyllalba.uk/100926.pdf#page=1},
+}`
